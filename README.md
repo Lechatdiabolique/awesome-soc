@@ -279,6 +279,8 @@ too much data such that tools and analysts become overwhelmed.
   * My recommendations: [Microsoft SharePoint](https://www.microsoft.com/en-us/microsoft-365/sharepoint/collaboration), Wiki (choose the one you prefer, or [use GitLab as a Wiki](https://docs.gitlab.com/ee/user/project/wiki/)).
 * **Vizualization tool for OSINT search and IOC**:
   * My recommendation: [OSINTracker](https://app.osintracker.com/)
+* **AI Agent Audit & Compliance**:
+  * My recommendation: [MOSS](https://github.com/mosscomputing/moss) - Cryptographic signing for AI agents using ML-DSA-44 post-quantum signatures. Creates tamper-proof audit trails for AI-powered SOC automation.
 
 
 # IT/security Watch 
