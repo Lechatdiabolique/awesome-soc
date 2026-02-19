@@ -280,7 +280,7 @@ too much data such that tools and analysts become overwhelmed.
 * **Vizualization tool for OSINT search and IOC**:
   * My recommendation: [OSINTracker](https://app.osintracker.com/)
 * **AI Agent Audit & Compliance**:
-  * My recommendation: [MOSS](https://github.com/mosscomputing/moss) - Cryptographic signing for AI agents using ML-DSA-44 post-quantum signatures. Creates tamper-proof audit trails for AI-powered SOC automation.
+  * My recommendation: [MOSS](https://pypi.org/project/moss-sdk/) - Cryptographic signing for AI agents using ML-DSA-44 post-quantum signatures. Creates tamper-proof audit trails for AI-powered SOC automation.
 
 
 # IT/security Watch 
